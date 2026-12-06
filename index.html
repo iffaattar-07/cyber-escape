@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CYBER ESCAPE — Think Fast. Detect Threats. Stay Secure.</title>
+<meta name="description" content="Cyber Escape is a cyberpunk browser game that teaches phishing, password, link and social-engineering defense through five mission levels.">
+<meta name="theme-color" content="#03060d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l9 5v10l-9 5-9-5V7z' fill='%2303060d' stroke='%2300ff9c' stroke-width='2'/%3E%3C/svg%3E">
+<!-- Optional font enhancement. The game falls back to local system fonts when offline. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="grid" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="flash" aria-hidden="true"></div>
+
+<div id="app">
+  <header id="hud" class="hud" hidden>
+    <div class="hud-l">
+      <button class="icon-btn" data-act="pause" aria-label="Pause" title="Pause (Esc)"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M8 5v14M16 5v14"/></svg></button>
+      <div class="hud-lvl"><small id="hSector">SECTOR 01</small><b id="hName">MISSION</b></div>
+    </div>
+    <div class="hud-c">
+      <div class="bar"><i id="barFill"></i></div>
+      <span id="barText">00:00</span>
+    </div>
+    <div class="hud-r">
+      <div class="stat lives" title="Cores (lives)"><small>CORES</small><div id="hLives"></div></div>
+      <div class="stat" title="Score"><small>SCORE</small><b id="hScore">000000</b></div>
+      <div class="stat" title="Streak multiplier"><small>COMBO</small><b id="hMult">x1</b></div>
+      <div class="stat xp" title="Experience"><small>XP</small><b id="hXP">0000</b></div>
+      <button class="icon-btn freeze" id="hFreeze" data-act="freeze" data-quiet="1" aria-label="Freeze time (F)" title="Freeze time 5s (F)"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></svg><em id="hFreezeN">1</em></button>
+      <button class="icon-btn" id="hSnd" data-act="sound" aria-label="Toggle sound" title="Sound"></button>
+    </div>
+  </header>
+
+  <main id="screen" class="screen" aria-live="polite"></main>
+
+  <footer id="foot"><span>CYBER ESCAPE</span><span class="sep">//</span><span>HACK CATS 2026</span><span class="sep">//</span><span>HTML5 · CSS3 · VANILLA JS · NO BACKEND</span></footer>
+</div>
+
+<div id="modal" class="modal" hidden></div>
+<noscript><p style="position:relative;z-index:9;padding:2rem;color:#00ff9c;font-family:monospace">CYBER ESCAPE needs JavaScript enabled to run.</p></noscript>
+
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="levels.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
