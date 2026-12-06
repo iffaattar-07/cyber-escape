@@ -201,7 +201,7 @@
     o = o || {};
     T.stop(); CE.onFrame = null; CE.keyHandler = null; CE.fbNext = null; CE.mcState = null; CE.freezeable = false;
     CE.playing = !!o.play; CE.paused = false; CE.closeModal();
-    scr.className = 'screen ' + cls; scr.innerHTML = html; void scr.offsetWidth; scr.classList.add('enter');
+    scr.className = 'screen'; scr.dataset.screen = cls; scr.innerHTML = html; void scr.offsetWidth; scr.classList.add('enter');
     CE.hud.show(!!o.hud);
     try { window.scrollTo(0, 0); } catch (e) { /* ignore */ }
     if (o.hud) CE.hud.update();
