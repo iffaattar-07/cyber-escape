@@ -204,6 +204,3 @@ This project is available for educational purposes. Runs entirely in the browser
 ---
 
 **CYBER ESCAPE** — Think Fast. Detect Threats. Stay Secure.
-
----
-*Originally created for Hack Cats 2026 at Kansas State University. GitHub: https://github.com/iffaattar-07/cyber-escape • Live: https://iffaattar-07.github.io/cyber-escape/*
